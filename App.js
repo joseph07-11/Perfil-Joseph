@@ -16,7 +16,7 @@ export default function App() {
   const student = {
     name: "Joseph Rafael Orozco Mendez",
     bio: "Futuro ingeniero informático, campeón de microfutbol y adicto al League of Legends.",
-    photo: require("./assets/FT.jpg"),
+    photo: require("./assets/Jr.jpg"),
     songs: [
       { title: "Trueno, DJ Premier - 344", url: "https://www.youtube.com/watch?v=-v-XiBhtAAM" },
       { title: "OZIL - PIRLO", url: "https://www.youtube.com/watch?v=NMGz_75umVQ" },
